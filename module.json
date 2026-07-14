@@ -1,0 +1,30 @@
+{
+  "id": "remove-attached-sounds-when-dead",
+  "title": "Remove Attached Sounds When Dead",
+  "description": "Stops Ambient Sounds attached with Token Attacher when a creature dies, restores them when revived, and synchronises sounds when the world starts.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Richard Taylor"
+    }
+  ],
+  "esmodules": [
+    "scripts/dead-attached-sounds.js"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "token-attacher",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "url": "https://github.com/nuck1234/remove-attached-sounds-when-dead",
+  "manifest": "https://raw.githubusercontent.com/nuck1234/remove-attached-sounds-when-dead/main/module.json",
+  "download": "https://github.com/nuck1234/remove-attached-sounds-when-dead/archive/refs/heads/main.zip"
+}
