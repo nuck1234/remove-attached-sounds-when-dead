@@ -24,6 +24,6 @@ NPC reaches 0 HP.
 ## Installation
 
 Place the module in:
-
+yy
 ```text
 FoundryVTT/Data/modules/remove-attached-sounds-when-dead
